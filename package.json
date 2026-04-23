@@ -1,0 +1,9 @@
+{
+  "name": "naver-rank-checker",
+  "version": "1.0.0",
+  "description": "네이버 검색 순위 확인 도구",
+  "type": "module",
+  "engines": {
+    "node": ">=18.x"
+  }
+}
